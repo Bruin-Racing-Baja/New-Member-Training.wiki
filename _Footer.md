@@ -3,7 +3,6 @@
 - [Getting Started Tutorial](https://product.hubspot.com/blog/git-and-github-tutorial-for-beginners)
 
 ## Command Line Basics
-Depending on the system you have there are a few options. 
 
 ### PowerShell
 
