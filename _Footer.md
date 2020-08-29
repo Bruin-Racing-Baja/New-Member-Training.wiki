@@ -10,6 +10,6 @@
 
 ### Command Line (similar to terminal for Mac users)
 
-#### WSL 
+### Windows Subsystem for Linux (WSL)
 - [Installing WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10) 
 - [WSL Awesome List](https://github.com/sirredbeard/Awesome-WSL)
