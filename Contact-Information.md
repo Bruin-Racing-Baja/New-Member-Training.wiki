@@ -1,4 +1,4 @@
 |Name                 | Email                     |
 |---------------------|---------------------------|
-|Tommy Kost (Director)| thomas.kost17@g.ucla.edu  |
+|Tommy Kost (Director)| thomaskost17@g.ucla.edu   |
 |                     |                           |
