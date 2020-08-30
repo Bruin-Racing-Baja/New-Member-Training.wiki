@@ -15,7 +15,12 @@ git clone https://github.com/Bruin-Racing-Baja/New-Member-Training.git
 cd New-Member-Training
 ```
 
-Now, we will make some changes to the repository! First, each of you will add a file titled `practiceFiles/<firstName_lastName>.cpp`. Adding a file can either be done through the VSCode interface or through the terminal using
+Now, we will make some changes to the repository! First, each of you will make your own branch. This is making a seperate version of the code for you to modify without changing the `master` branch. Note, we want to always ensure the master branch is able to be built and run without issues--it is for working code. To do this we will run the following command:
+
+```
+git checkout -b New-Member-On-boarding/<firstName_last_name>/git-workflow-run-through
+```
+You now have your own branch from which to work on without worry of altering the `master` branch! Each of you will now add a file titled `practiceFiles/<firstName_lastName>.cpp`. Adding a file can either be done through the VSCode interface or through the terminal using
 ```
 touch practiceFiles/<firstName_lastName>.cpp
 ```
@@ -34,4 +39,13 @@ Maintaining readable code is an important part of developing. As a result before
 ./format
 ```
 
-This will auto-format and save the code according to an identical style for everyone! Now, that we have made a change lets continue our git workflow. To record our changes in our version control we should run 
+This will auto-format and save the code according to an identical style for everyone! Now, that we have made a change lets continue our git workflow. To record our changes in our version control we should run the following command (ensure you are in the top level directory of the repository first):
+
+```
+git add .
+```
+This command will cause git to track our changes. Once we are satisfied with these changes and want them to be recorded as a sort of "checkpoint", we should run the following command:
+
+```
+git commit -m "some message describing your commit"
+```
