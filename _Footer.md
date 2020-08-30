@@ -9,7 +9,7 @@
 
 
 ### CMD
--[CMD Basic Commands](https://www.ionos.com/digitalguide/server/know-how/windows-cmd-commands/)
+- [CMD Basic Commands](https://www.ionos.com/digitalguide/server/know-how/windows-cmd-commands/)
 
 ### Command Line (similar to terminal for Mac users)
 - [Basic Linux Commands](https://maker.pro/linux/tutorial/basic-linux-commands-for-beginners)
