@@ -1,7 +1,7 @@
 ## Git Workflow explanation
 
 - [Logic for Rebasing](https://www.themoderncoder.com/a-better-git-workflow-with-rebase/)
-- [Example using VSCode GUI](https://www.youtube.com/watch?v=AKNYgP0yEOY)(command line is preferable)
+- [Example using VSCode GUI](https://www.youtube.com/watch?v=AKNYgP0yEOY) *Note: command line is preferable*
 
 ##  Fixing Merge Conflicts
 
