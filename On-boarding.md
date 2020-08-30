@@ -8,6 +8,8 @@ Please follow the steps in the [Environment Setup](https://github.com/Bruin-Raci
 
 Now that you have setup your local environment, it is time to get used to working and developing with git. Several resources on how git works are pasted below. If you have not used Git or another form of version control, I advise you look through them to get a better understanding of what we are doing and what the terms mean. 
 
+You will be performing a task so make an card on the Kanban board (under `projects`) titled `<firstname_lastName> Onboarding`. Right click on the bard and convert this to an issue. Note the number of the issue you made, this will be important when making your pull request at the end.
+
 To begin, we will clone the repository onto your local machine. This can be done with the following command (to be run terminal or command line wherever you would like the repository to exist):
 
 ```
@@ -71,10 +73,9 @@ The last command will allow you to squash commits. Squash all commits except for
 Now that this has been done, we can clean up our git tree with the following command:
 
 ```
-git checkout master
-git rebase New-Member-On-boarding/<firstName_last_name>/git-workflow-run-through
+git push --set-upstream origin New-Member-On-boarding/<fitstName_lastName>/git-workflow-run-through
 ```
 
-At this point we are all but done. now we just need to make a pull request. It is best to do this in the Online GUI. Go to the repository, and switch to your branch. Click on your branch and click on `create pull request`. Write a description and submit your pull request. Once it is accepted your request will be merged into `master`. 
+At this point we are all but done. now we just need to make a pull request. It is best to do this in the Online GUI. Go to the repository, and switch to your branch. Click on your branch and click on `create pull request`. Write a description and make sure to link your merge request to the issue you made at the beginning. This can be done by putting `closes #<issue_number>` in the descrition. You can now submit your pull request. Once it is accepted your request will be merged into `master`. 
 
 Congrats! You made your first pull request!
