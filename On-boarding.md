@@ -33,7 +33,7 @@ printf("Hello World!);
 }
 ```
 
-Maintaining readable code is an important part of developing. As a result before we push code to the repository, we should run an automated linter. We have already setup a linter for this repository (the details regarding it can be found in the `.clang-format` file for those who are curious). Feel free to mess the code up with extra spaces and enters. Now run the liner with the following command:
+Maintaining readable code is an important part of developing. As a result before we push code to the repository, we should run an automated linter. We have already setup a linter for this repository (the details regarding it can be found in the `.clang-format` file for those who are curious). Feel free to mess the code up with extra spaces and enters. Now run the linter with the following command:
 
 ```
 ./format
@@ -49,3 +49,32 @@ This command will cause git to track our changes. Once we are satisfied with the
 ```
 git commit -m "some message describing your commit"
 ```
+
+Using the `git add` and `git commit` commands described earlier you can add and track the changes that you make to your branch. It is good practice to do this often so you have a finer granularity of changes that you can revert to if something goes wrong. You can now edit the `README.md` file to place your own bio in the `Bios` section. 
+
+Once you have made your changes to the `Bios` section it is time to merge your code into `master`! This is an important process and should be done carefully. Here I will outline the steps to be taken, if you are curious as to why we do this I suggest you look at the [Git Workflow page](https://github.com/Bruin-Racing-Baja/New-Member-Training/wiki/Git-Workflow). 
+
+First, we want to make sure our branch has all the information from master (in case new code was pushed to it by someone else while you were working on your branch). This is done by the following command:
+
+```
+git checkout master
+git pull
+```
+You now have the latest and greatest code from master. There might be merge conflicts. Use the VSCode GUI to resolve any of these (click on the git symbol on the left sidebar). Note, resolving conflicts can be confusing, you have to make sure you preserve both your changes and the changes of others. If you need a further explanation, a few resources will be linked in the [Git Workflow page](https://github.com/Bruin-Racing-Baja/New-Member-Training/wiki/Git-Workflow). Once all merge conflicts have been resolved run the following command
+
+```
+git checkout New-Member-On-boarding/<firstName_last_name>/git-workflow-run-through
+git rebase -i origin/master
+```
+The last command will allow you to squash commits. Squash all commits except for your first commit--this will make the git tree much more clean. Rebasing can also be a confusing process, refer to [Git Workflow page](https://github.com/Bruin-Racing-Baja/New-Member-Training/wiki/Git-Workflow) section on squashing for a more thorough explanation. 
+
+Now that this has been done, we can clean up our git tree with the following command:
+
+```
+git checkout master
+git rebase New-Member-On-boarding/<firstName_last_name>/git-workflow-run-through
+```
+
+At this point we are all but done. now we just need to make a pull request. It is best to do this in the Online GUI. Go to the repository, and switch to your branch. Click on your branch and click on `create pull request`. Write a description and submit your pull request. Once it is accepted your request will be merged into `master`. 
+
+Congrats! You made your first pull request!
