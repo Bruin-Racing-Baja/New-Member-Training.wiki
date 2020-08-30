@@ -26,7 +26,7 @@ pick 87871a I'm ready!
 pick 0c3317 Whoops, not yet... 
 pick 871adf OK, feature Z is fully implemented      --- newest commit 
 ```
-We will then alter the text to the following result. This will pick the first commit and squash all subsequent commits. Note that the keybindings for editing are [vim keybindings](https://vimsheet.com/). If you are more curious about learning vim (its a great editor) feel free to ask any of the leads about it.
+We will then alter the text to the following result. This will pick the first commit and squash all subsequent commits. Note that the keybindings for editing will be using nano. This works, but this example describes the process using [vim keybindings](https://vimsheet.com/). If vim is not set as the default editor and you would like to use it run `git config --global core.editor "vim"`. If you are more curious about learning vim (its a great editor) feel free to ask any of the leads about it.
 ```
 pick d94e78 Prepare the workbench for feature Z     --- older commit
 s 4e9baa Cool implementation 
