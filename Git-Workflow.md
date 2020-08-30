@@ -16,7 +16,7 @@ Here we will go over one possible method of squashing commits. There are several
 ```
 git rebase -i origin/master
 ```
-Note the `i` flag is short for interactive. This will let you pick which commits you want to squash and which you do not. Typically you will want to squash all commits, but it is nice to have this control in some cases. Running this command will produce a result similar to this:
+Note the `-i` flag is short for interactive. This will let you pick which commits you want to squash and which you do not. Typically you will want to squash all commits, but it is nice to have this control in some cases. Running this command will produce a result similar to this:
 ```
 pick d94e78 Prepare the workbench for feature Z     --- older commit
 pick 4e9baa Cool implementation 
