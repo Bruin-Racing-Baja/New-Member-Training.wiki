@@ -29,7 +29,7 @@ Then copy the following code to your file and save the contents.
 ```C++
 #include<stdio.h>
 int main(){
-printf("Hello World!);
+printf("Hello World!");
 }
 ```
 
