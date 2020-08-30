@@ -12,6 +12,26 @@ To begin, we will clone the repository onto your local machine. This can be done
 
 ```
 git clone https://github.com/Bruin-Racing-Baja/New-Member-Training.git
+cd New-Member-Training
 ```
 
-Now, we will make some changes to the repository!
+Now, we will make some changes to the repository! First, each of you will add a file titled `practiceFiles/<firstName_lastName>.cpp`. Adding a file can either be done through the VSCode interface or through the terminal using
+```
+touch practiceFiles/<firstName_lastName>.cpp
+```
+Then copy the following code to your file and save the contents. 
+
+```C++
+#include<stdio.h>
+int main(){
+printf("Hello World!);
+}
+```
+
+Maintaining readable code is an important part of developing. As a result before we push code to the repository, we should run an automated linter. We have already setup a linter for this repository (the details regarding it can be found in the `.clang-format` file for those who are curious). Feel free to mess the code up with extra spaces and enters. Now run the liner with the following command:
+
+```
+./format
+```
+
+This will auto-format and save the code according to an identical style for everyone! Now, that we have made a change lets continue our git workflow. To record our changes in our version control we should run 
