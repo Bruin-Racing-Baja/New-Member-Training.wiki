@@ -3,7 +3,7 @@
 - [Getting Started Tutorial](https://product.hubspot.com/blog/git-and-github-tutorial-for-beginners)
 
 ## Command Line Basics
-On windows machines, powershell and WSL are both particularly powerful options.
+On Windows machines, PowerShell and WSL are both particularly powerful options.
 
 ### PowerShell
 - [Using Powershell](https://www.varonis.com/blog/windows-powershell-tutorials/)
