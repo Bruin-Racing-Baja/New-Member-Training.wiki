@@ -5,10 +5,14 @@
 ## Command Line Basics
 
 ### PowerShell
+- [Using Powershell](https://www.varonis.com/blog/windows-powershell-tutorials/)
+
 
 ### CMD
+-[CMD Basic Commands](https://www.ionos.com/digitalguide/server/know-how/windows-cmd-commands/)
 
 ### Command Line (similar to terminal for Mac users)
+- [Basic Linux Commands](https://maker.pro/linux/tutorial/basic-linux-commands-for-beginners)
 
 ### Windows Subsystem for Linux (WSL)
 - [Installing WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10) 
