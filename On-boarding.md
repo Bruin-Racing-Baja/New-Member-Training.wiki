@@ -76,6 +76,6 @@ Now that this has been done, we can clean up our git tree with the following com
 git push --set-upstream origin New-Member-On-boarding/<fitstName_lastName>/git-workflow-run-through
 ```
 
-At this point we are all but done. now we just need to make a pull request. It is best to do this in the Online GUI. Go to the repository, and switch to your branch. Click on your branch and click on `create pull request`. Write a description and make sure to link your merge request to the issue you made at the beginning. This can be done by putting `closes #<issue_number>` in the description. You can now submit your pull request. Once it is accepted your request will be merged into `master`. 
+At this point we are all but done. now we just need to make a pull request. It is best to do this in the Online GUI. Go to the repository, and switch to your branch. Click on your branch and click on `create pull request`. Write a description and make sure to link your merge request to the issue you made at the beginning. This can be done by putting `closes #<issue_number>` in the description. You can now submit your pull request. Once it is accepted your request will be merged into `master`. You should wait until your code has been approved and given a plus one from one of the admins before merging.
 
 Congrats! You made your first pull request!
