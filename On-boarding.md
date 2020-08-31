@@ -79,3 +79,6 @@ git push --set-upstream origin New-Member-On-boarding/<fitstName_lastName>/git-w
 At this point we are all but done. now we just need to make a pull request. It is best to do this in the Online GUI. Go to the repository, and switch to your branch. Click on your branch and click on `create pull request`. Write a description and make sure to link your merge request to the issue you made at the beginning. This can be done by putting `closes #<issue_number>` in the description. You can now submit your pull request. Once it is accepted your request will be merged into `master`. You should wait until your code has been approved and given a plus one from one of the admins before merging.
 
 Congrats! You made your first pull request!
+
+*Note: I have left my branch open to serve for a reference, normally the branch should be deleted once the code has been merged into master*
+
