@@ -2,7 +2,7 @@ This document outlines the on-boarding process for members. Please follow the st
 
 ## Environment Setup
 
-Please follow the steps in the [Environment Setup](Environment-Setup.md) page. This page will describe the setup and installation of the Arduino IDE, VSCode, and PlatformIO. Following this setup will ensure that we all have identical access to libraries and identical environments in which to develop on. This is important for developing portable and maintainable code.
+Please follow the steps in the [Environment Setup](Environment-Setup) page. This page will describe the setup and installation of the Arduino IDE, VSCode, and PlatformIO. Following this setup will ensure that we all have identical access to libraries and identical environments in which to develop on. This is important for developing portable and maintainable code.
 
 ## Git Workflow
 
@@ -54,7 +54,7 @@ git commit -m "some message describing your commit"
 
 Using the `git add` and `git commit` commands described earlier you can add and track the changes that you make to your branch. It is good practice to do this often so you have a finer granularity of changes that you can revert to if something goes wrong. You can now edit the `README.md` file to place your own bio in the `Bios` section. 
 
-Once you have made your changes to the `Bios` section it is time to merge your code into `master`! This is an important process and should be done carefully. Here I will outline the steps to be taken, if you are curious as to why we do this I suggest you look at the [Git Workflow page](Git-Workflow.md). 
+Once you have made your changes to the `Bios` section it is time to merge your code into `master`! This is an important process and should be done carefully. Here I will outline the steps to be taken, if you are curious as to why we do this I suggest you look at the [Git Workflow page](Git-Workflow). 
 
 First, we want to make sure our branch has all the information from master (in case new code was pushed to it by someone else while you were working on your branch). This is done by the following command:
 
@@ -62,13 +62,13 @@ First, we want to make sure our branch has all the information from master (in c
 git checkout master
 git pull
 ```
-You now have the latest and greatest code from master. There might be merge conflicts. Use the VSCode GUI to resolve any of these (click on the git symbol on the left sidebar). Note, resolving conflicts can be confusing, you have to make sure you preserve both your changes and the changes of others. If you need a further explanation, a few resources will be linked in the [Git Workflow page](Git-Workflow.md). Once all merge conflicts have been resolved run the following command
+You now have the latest and greatest code from master. There might be merge conflicts. Use the VSCode GUI to resolve any of these (click on the git symbol on the left sidebar). Note, resolving conflicts can be confusing, you have to make sure you preserve both your changes and the changes of others. If you need a further explanation, a few resources will be linked in the [Git Workflow page](Git-Workflow). Once all merge conflicts have been resolved run the following command
 
 ```
 git checkout New-Member-On-boarding/<firstName_last_name>/git-workflow-run-through
 git rebase -i origin/master
 ```
-The last command will allow you to squash commits. Squash all commits except for your first commit--this will make the git tree much more clean. Rebasing can also be a confusing process, refer to [Git Workflow page](Git-Workflow.md) section on squashing for a more thorough explanation. 
+The last command will allow you to squash commits. Squash all commits except for your first commit--this will make the git tree much more clean. Rebasing can also be a confusing process, refer to [Git Workflow page](Git-Workflow) section on squashing for a more thorough explanation. 
 
 Now that this has been done, we can clean up our git tree with the following command:
 
