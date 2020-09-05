@@ -16,6 +16,7 @@ To begin, we will clone the repository onto your local machine. This can be done
 git clone https://github.com/Bruin-Racing-Baja/New-Member-Training.git
 cd New-Member-Training
 ```
+*If the git command returns an error, you will have to install git on your system* 
 
 Now, we will make some changes to the repository! First, each of you will make your own branch. This is making a seperate version of the code for you to modify without changing the `master` branch. Note, we want to always ensure the master branch is able to be built and run without issues--it is for working code. To do this we will run the following command:
 
