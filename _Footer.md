@@ -1,6 +1,7 @@
 ## Git Resources
 - [Terminology](https://opensource.com/article/19/2/git-terminology)
 - [Getting Started Tutorial](https://product.hubspot.com/blog/git-and-github-tutorial-for-beginners)
+- [Installing Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 
 ## Command Line Basics
 On Windows machines, PowerShell and WSL are both particularly powerful options.
