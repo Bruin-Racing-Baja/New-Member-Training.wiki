@@ -40,6 +40,7 @@ Maintaining readable code is an important part of developing. As a result before
 ```
 ./format
 ```
+*Note: you may need to run `npm install -g clang-format` to install clang format. Highly encourage you get some form of Linux based environment to make running and installing packages easy*
 
 This will auto-format and save the code according to an identical style for everyone! Now, that we have made a change lets continue our git workflow. To record our changes in our version control we should run the following command (ensure you are in the top level directory of the repository first):
 
