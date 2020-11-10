@@ -23,6 +23,8 @@ Now, we will make some changes to the repository! First, each of you will make y
 ```
 git checkout -b New-Member-On-boarding/<firstName_last_name>/git-workflow-run-through
 ```
+*Note: `<...>`generally denotes a variable to be completely replaced. the branch name for John Doe would be  `New-Member-On-boarding/john_doe/git-workflow-run-through`*
+
 You now have your own branch from which to work on without worry of altering the `master` branch! Each of you will now add a file titled `practiceFiles/<firstName_lastName>.cpp`. Adding a file can either be done through the VSCode interface or through the terminal using
 ```
 touch practiceFiles/<firstName_lastName>.cpp
